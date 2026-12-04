@@ -1,0 +1,5 @@
+1|Jhasmine M. Aquino|BSIT - A|94.0
+2|Angelo V. Dela Llarte|BSIT - A|93.0
+3|Jamaica J. Lago|BSIT - A|93.0
+4|Egie Dela Cruz|BSIT - A|92.0
+5|John Adolfo|BSIT - A|92.0
